@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume Tailor",
+  "description": "An AI-powered application to create a new resume or tailor your existing resume to a specific job description. It offers modern templates, ATS optimization, and a PDF download feature, all enhanced by Gemini.",
+  "requestFramePermissions": []
+}
